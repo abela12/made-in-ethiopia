@@ -26,6 +26,7 @@ A collection of awesome projects created by Ethiopians that are accessible to ev
 |:---|:---|:---|
 | [CBE Verifier](https://github.com/jayvhaile/cbe-verifier) | `cbe-verifier` is a TypeScript library designed to verify transactions from the Commercial Bank of Ethiopia (CBE). This library provides functions to verify transaction details and detect transaction IDs from screenshots. | [Haileyesus Shitalem](#https://github.com/jayvhaile/) |
 
+| [cheki](https://github.com/1RB/cheki) | Checks an Ethiopian bank or mobile money receipt with the bank that issued it. Free website at [cheki.et](https://cheki.et), plus a no-key REST API and SDKs for JS, Python, PHP, Go and Dart. | [1RB](https://github.com/1RB) |
 ## <h6 id="D"><strong>D</strong></h6>
 | Name | Description | Made By |
 |:---|:---|:---|
